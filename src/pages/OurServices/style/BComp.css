@@ -1,0 +1,108 @@
+/* Container */
+.bcomp-container {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+  background: #f9fafb;
+  border-radius: 12px;
+}
+
+.bcomp-title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.bcomp-subtitle {
+  color: #6b7280;
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+}
+
+/* Desktop Grid */
+.bcomp-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.bcomp-card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 30px 25px;
+  flex: 1 1 280px;
+  max-width: 320px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.bcomp-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Icons */
+.bcomp-icon {
+  font-size: 3rem;
+  color: #f97316;
+  margin-bottom: 15px;
+}
+
+/* More Information button */
+.bcomp-more-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+   background: #ef731a;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.bcomp-more-btn:hover {
+background: #9c4100;
+}
+
+/* Mobile Carousel */
+.bcomp-carousel {
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.bcomp-btn {
+ background: #f97316;
+  color: #fff;
+  border: none;
+  padding: 12px 18px;
+  font-size: 1.8rem;
+  cursor: pointer;
+  border-radius: 8px;
+  margin: 0 12px;
+  transition: background 0.3s;
+}
+
+.bcomp-btn:hover {
+  background: #9c4100;
+}
+
+@media screen and (max-width: 768px) {
+  .bcomp-grid {
+    display: none;
+  }
+  .bcomp-carousel {
+    display: flex;
+  }
+  .bcomp-card {
+    max-width: 80%;
+    padding: 25px;
+  }
+  .bcomp-more-btn{
+    padding: 10px 9px;
+    font-size: 13px;;
+  }
+}
