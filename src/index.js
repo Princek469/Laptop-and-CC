@@ -26,14 +26,9 @@ import About from "./pages/About";
 import Services from "./pages/Services";
 import Contact from "./pages/Contact";
 import "./index.css";
-import BComp from "./pages/OurServices/BComp";
-import WebDev from "./pages/OurServices/WebDev";
-import IntegrationTech from "./pages/OurServices/IntegrationTech";
-import Programming from "./pages/OurServices/Programming";
-import ItConsul from "./pages/OurServices/ItConsul";
 import SoftDevSupp from "./pages/OurServices/SoftDevSupp";
 import NetSolu from "./pages/OurServices/NetSolu";
-import AI from "./pages/OurServices/AI";
+
 
 const router = createBrowserRouter([
   {
@@ -44,14 +39,8 @@ const router = createBrowserRouter([
       { path: "about", element: <About /> },
       { path: "services", element: <Services /> },
       { path: "contact", element: <Contact /> },
-      { path: "basicsOfComputer", element: <BComp /> },
-      { path: "webDevelopment", element: <WebDev /> },
-      { path: "integration", element: <IntegrationTech /> },
-      { path: "programmingCoding", element: <Programming /> },
-      { path: "itConsulting", element: <ItConsul /> },
       { path: "softwareDev", element: <SoftDevSupp /> },
-      { path: "netSolu", element: <NetSolu /> },
-      { path: "artificialIntelligence", element: <AI /> },
+      { path: "netSolu", element: <NetSolu /> }
     ],
   },
 ]);
