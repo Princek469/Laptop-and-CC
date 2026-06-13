@@ -26,8 +26,9 @@ import About from "./pages/About";
 import Services from "./pages/Services";
 import Contact from "./pages/Contact";
 import "./index.css";
+import ItConsul from "./pages/OurServices/ItConsul";
 import SoftDevSupp from "./pages/OurServices/SoftDevSupp";
-import NetSolu from "./pages/OurServices/NetSolu";
+
 
 
 const router = createBrowserRouter([
@@ -39,8 +40,9 @@ const router = createBrowserRouter([
       { path: "about", element: <About /> },
       { path: "services", element: <Services /> },
       { path: "contact", element: <Contact /> },
+      { path: "itConsulting", element: <ItConsul /> },
       { path: "softwareDev", element: <SoftDevSupp /> },
-      { path: "netSolu", element: <NetSolu /> }
+      
     ],
   },
 ]);
