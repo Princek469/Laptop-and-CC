@@ -1,16 +1,16 @@
 import { useState } from "react";
 import { FaMapMarkerAlt, FaEnvelope, FaPhone } from "react-icons/fa";
 import "../css/Contact.css";
-import emailjs from "emailjs-com";
+// import emailjs from "emailjs-com";
 
 
 // Firebase Imports
-import { db, rtdb } from "../firebase"; 
-import { collection, addDoc, Timestamp } from "firebase/firestore";
-import { ref, push, set } from "firebase/database";
+// import { db, rtdb } from "../firebase"; 
+// import { collection, addDoc, Timestamp } from "firebase/firestore";
+// import { ref, push, set } from "firebase/database";
 
 export default function Contact() {
-  const [form, setForm] = useState({ fname: "", email: "", message: "" });
+  // const [form, setForm] = useState({ fname: "", email: "", message: "" });
   // const [loading, setLoading] = useState(false);
 
   // const handleChange = (e) => {
