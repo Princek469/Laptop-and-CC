@@ -5,12 +5,12 @@ import {
  
   FaPhone
 } from "react-icons/fa";
-import emailjs from "emailjs-com";
+// import emailjs from "emailjs-com";
 
 // Firebase Imports
-import { db, rtdb } from "../firebase";
-import { collection, addDoc, Timestamp } from "firebase/firestore";
-import { ref, push, set } from "firebase/database";
+// import { db, rtdb } from "../firebase";
+// import { collection, addDoc, Timestamp } from "firebase/firestore";
+// import { ref, push, set } from "firebase/database";
 
 function Footer() {
 
@@ -21,7 +21,7 @@ function Footer() {
   // }
 
 
-  const [form, setForm] = useState({ fname: "", email: "", message: "" });
+  // const [form, setForm] = useState({ fname: "", email: "", message: "" });
   // const [loading, setLoading] = useState(false);
 
   // Handle input changes
