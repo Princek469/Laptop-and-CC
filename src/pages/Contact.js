@@ -11,57 +11,57 @@ import { ref, push, set } from "firebase/database";
 
 export default function Contact() {
   const [form, setForm] = useState({ fname: "", email: "", message: "" });
-  const [loading, setLoading] = useState(false);
+  // const [loading, setLoading] = useState(false);
 
-  const handleChange = (e) => {
-    const { name, value } = e.target;
-    setForm({ ...form, [name]: value });
-  };
+  // const handleChange = (e) => {
+  //   const { name, value } = e.target;
+  //   setForm({ ...form, [name]: value });
+  // };
 
-  const handleSubmit = async (e) => {
-  e.preventDefault();
-  setLoading(true);
+//   const handleSubmit = async (e) => {
+//   e.preventDefault();
+//   setLoading(true);
 
-  try {
-    // ✅ Save to Firestore
-    await addDoc(collection(db, "contacts"), {
-      fname: form.fname,
-      email: form.email,
-      message: form.message,
-      createdAt: Timestamp.now(),
-    });
+//   try {
+//     // ✅ Save to Firestore
+//     await addDoc(collection(db, "contacts"), {
+//       fname: form.fname,
+//       email: form.email,
+//       message: form.message,
+//       createdAt: Timestamp.now(),
+//     });
 
-    // ✅ Save to Realtime Database
-    const newRef = push(ref(rtdb, "contacts"));
-    await set(newRef, {
-      fname: form.fname,
-      email: form.email,
-      message: form.message,
-      createdAt: new Date().toISOString(),
-    });
+//     // ✅ Save to Realtime Database
+//     const newRef = push(ref(rtdb, "contacts"));
+//     await set(newRef, {
+//       fname: form.fname,
+//       email: form.email,
+//       message: form.message,
+//       createdAt: new Date().toISOString(),
+//     });
 
-    // ✅ Send Email via EmailJS
-    await emailjs.send(
-      "service_43t3aue",   // 🔹 replace with your EmailJS Service ID
-      "template_gso6tdt",  // 🔹 replace with your EmailJS Template ID
-      {
-        fname: form.fname,
-    email: form.email,
-    message: form.message,
-    time: new Date().toLocaleString(),
-      },
-      "e7Z_eZtSqMy9sS1mG"    // 🔹 replace with your EmailJS Public Key
-    );
+//     // ✅ Send Email via EmailJS
+//     await emailjs.send(
+//       "service_43t3aue",   // 🔹 replace with your EmailJS Service ID
+//       "template_gso6tdt",  // 🔹 replace with your EmailJS Template ID
+//       {
+//         fname: form.fname,
+//     email: form.email,
+//     message: form.message,
+//     time: new Date().toLocaleString(),
+//       },
+//       "e7Z_eZtSqMy9sS1mG"    // 🔹 replace with your EmailJS Public Key
+//     );
 
-    alert("Message submitted successfully! ✅");
-    setForm({ fname: "", email: "", message: "" }); 
-  } catch (error) {
-    console.error("Error: ", error);
-    alert("❌ Something went wrong, try again.");
-  }
+//     alert("Message submitted successfully! ✅");
+//     setForm({ fname: "", email: "", message: "" }); 
+//   } catch (error) {
+//     console.error("Error: ", error);
+//     alert("❌ Something went wrong, try again.");
+//   }
 
-  setLoading(false);
-};
+//   setLoading(false);
+// };
 
 
   return (

@@ -1,16 +1,12 @@
 import React from "react";
-import {
-  FaTwitter,
-  FaLinkedinIn,
-  FaInstagram,
-} from "react-icons/fa";
+
 
 
 export default function Topbar() {
 
-  function handleSocialMedia(){
-    alert("Social Media Link Creation is in progress !");
-  }
+  // function handleSocialMedia(){
+  //   alert("Social Media Link Creation is in progress !");
+  // }
 
   return (
     <div className="topbar">

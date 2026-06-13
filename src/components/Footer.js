@@ -2,9 +2,7 @@ import React, { useState } from "react";
 import {
   FaHome,
   FaEnvelope,
-  FaTwitter,
-  FaLinkedinIn,
-  FaInstagram,
+ 
   FaPhone
 } from "react-icons/fa";
 import emailjs from "emailjs-com";
@@ -18,66 +16,66 @@ function Footer() {
 
 
   //Socila Media linls
-  function handleSocialMedia(){
-    alert('Social Media Link Creation is in Progress!')
-  }
+  // function handleSocialMedia(){
+  //   alert('Social Media Link Creation is in Progress!')
+  // }
 
 
   const [form, setForm] = useState({ fname: "", email: "", message: "" });
-  const [loading, setLoading] = useState(false);
+  // const [loading, setLoading] = useState(false);
 
   // Handle input changes
-  const handleChange = (e) => {
-    const { name, value } = e.target;
-    setForm({ ...form, [name]: value });
-  };
+  // const handleChange = (e) => {
+  //   const { name, value } = e.target;
+  //   setForm({ ...form, [name]: value });
+  // };
 
   // Handle form submit
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    setLoading(true);
+  // const handleSubmit = async (e) => {
+  //   e.preventDefault();
+  //   setLoading(true);
 
-    try {
-      // ✅ Save to Firestore
-      await addDoc(collection(db, "footerContacts"), {
-        name: form.fname,
-        email: form.email,
-        message: form.message,
-        createdAt: Timestamp.now(),
-      });
+  //   try {
+  //     // ✅ Save to Firestore
+  //     await addDoc(collection(db, "footerContacts"), {
+  //       name: form.fname,
+  //       email: form.email,
+  //       message: form.message,
+  //       createdAt: Timestamp.now(),
+  //     });
 
       
 
-      // ✅ Save to Realtime Database
-      const newRef = push(ref(rtdb, "footerContacts"));
-      await set(newRef, {
-        name: form.fname,
-        email: form.email,
-        message: form.message,
-        createdAt: new Date().toISOString(),
-      });
+  //     // ✅ Save to Realtime Database
+  //     const newRef = push(ref(rtdb, "footerContacts"));
+  //     await set(newRef, {
+  //       name: form.fname,
+  //       email: form.email,
+  //       message: form.message,
+  //       createdAt: new Date().toISOString(),
+  //     });
 
-        await emailjs.send(
-      "service_43t3aue",   // 🔹 replace with your EmailJS Service ID
-      "template_gso6tdt",  // 🔹 replace with your EmailJS Template ID
-      {
-        fname: form.fname,
-    email: form.email,
-    message: form.message,
-    time: new Date().toLocaleString(),
-      },
-      "e7Z_eZtSqMy9sS1mG"    // 🔹 replace with your EmailJS Public Key
-    );
+  //       await emailjs.send(
+  //     "service_43t3aue",   // 🔹 replace with your EmailJS Service ID
+  //     "template_gso6tdt",  // 🔹 replace with your EmailJS Template ID
+  //     {
+  //       fname: form.fname,
+  //   email: form.email,
+  //   message: form.message,
+  //   time: new Date().toLocaleString(),
+  //     },
+  //     "e7Z_eZtSqMy9sS1mG"    // 🔹 replace with your EmailJS Public Key
+  //   );
 
-      alert("✅ Message submitted successfully!");
-      setForm({ fname: "", email: "", message: "" }); // Reset form
-    } catch (error) {
-      console.error("Error saving footer form: ", error);
-      alert("❌ Something went wrong, try again.");
-    }
+  //     alert("✅ Message submitted successfully!");
+  //     setForm({ fname: "", email: "", message: "" }); // Reset form
+  //   } catch (error) {
+  //     console.error("Error saving footer form: ", error);
+  //     alert("❌ Something went wrong, try again.");
+  //   }
 
-    setLoading(false);
-  };
+  //   setLoading(false);
+  // };
 
   return (
     <footer className="footer">
