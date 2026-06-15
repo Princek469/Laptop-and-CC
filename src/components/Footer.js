@@ -86,7 +86,7 @@ function Footer() {
           <ul>
             <li>
               <FaHome className="footer-icon" />
-              <p>D 150 Noida sector 51 near Manav Racha school</p>
+              <p>D 150 Noida sector 51 near Manav Racha International school</p>
             </li>
              <li>
               <FaPhone className="footer-icon" />

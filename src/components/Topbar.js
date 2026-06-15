@@ -13,8 +13,8 @@ export default function Topbar() {
       
       <div className="contact-info">
         
-        <span><i className="fas fa-phone-alt">8700420083</i></span>
-        <span><i className="fas fa-envelope"></i>fixitlap.in@gmail.com</span>
+        <span><i className="">8700420083</i></span>
+        <span><i className=""></i>fixitlap.in@gmail.com</span>
       </div>
       <div className="social-links">
         {/* <a href="#" className="instagram" onClick={handleSocialMedia}><FaInstagram /></a>

@@ -91,7 +91,7 @@ export default function Contact() {
                 <h3>Address</h3>
                 <p>
                   <br />
-                  D 150 Noida sector 51 near Manav Racha school
+                  D 150 Noida sector 51 near Manav Racha International school
                 </p>
               </div>
             </div>
