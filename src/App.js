@@ -2,6 +2,7 @@ import { Outlet } from "react-router-dom";
 import Topbar from "./components/Topbar";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import "./App.css"
 
 export default function App() {
   return (

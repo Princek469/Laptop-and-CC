@@ -36,3 +36,143 @@
     transform: rotate(360deg);
   }
 }
+
+/* Container for the buttons */
+.banner-buttons-container {
+  position: absolute;
+  top: 60%; /* Adjust this to move buttons lower if they hit the text */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px; /* Adjust the space between the two buttons */
+  z-index: 10;
+}
+
+/* Base style for both buttons */
+.btn-action {
+  padding: 15px 40px;
+  border-radius: 50px; /* Fully rounded/pill shape */
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  transition: transform 0.3s ease;
+  white-space: nowrap;
+}
+
+.call-btn { background-color: #007bff; }
+.whatsapp-btn { background-color: #25d366; }
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+  .banner-buttons-container {
+    gap: 15px; /* Less space on mobile */
+  }
+  .btn-action {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
+
+
+/* Container for the buttons */
+.banner-actions {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 20px;
+  z-index: 10;
+}
+
+/* Button Styling */
+.btn-action {
+  padding: 12px 30px;
+  border-radius: 50px; /* Rounded effect */
+  text-decoration: none;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.3s ease;
+}
+
+.call-btn { background-color: #007bff; color: white; }
+.whatsapp-btn { background-color: #25d366; color: white; }
+
+.btn-action:hover { transform: scale(1.05); }
+
+/* Media Queries for responsiveness */
+@media (max-width: 768px) {
+  .banner-actions {
+    flex-direction: column; /* Stack vertically on small screens */
+    gap: 10px;
+  }
+  .btn-action {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
+
+
+
+
+.whats-app {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right: 15px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 100;
+}
+
+.my-float {
+    margin-top: 16px;
+}
+
+
+.phone {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    left: 15px;
+    background-color: #0931e2;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 100;
+}
+
+.whats-app, .phone {
+  display: flex;
+  align-items: center; /* Vertically centers the icon and text */
+  justify-content: center;
+  gap: 8px; /* Adds space between the icon and the text */
+  padding: 12px 25px;
+  border-radius: 50px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.whats-app { background-color: #25d366; }
+.phone { background-color: #007bff; }
+
+/* Optional: Icon size adjustment */
+.whats-app i, .phone i {
+  font-size: 37px;
+    margin: 10px;
+}
+
+
