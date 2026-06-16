@@ -108,7 +108,7 @@ export default function Contact() {
               <FaPhone className="icon" />
               <div>
                 <h3>Phone</h3>
-                <p> 8700420083 </p>
+                <p> 8588805295 </p>
               </div>
             </div>
           </div>

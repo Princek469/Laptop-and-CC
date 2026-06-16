@@ -90,7 +90,7 @@ function Footer() {
             </li>
              <li>
               <FaPhone className="footer-icon" />
-              <p>8700420083</p>
+              <p>8588805295</p>
             </li>
             <li>
               <FaEnvelope className="footer-icon" />

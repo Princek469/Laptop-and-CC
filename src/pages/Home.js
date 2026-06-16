@@ -39,11 +39,11 @@ export default function Home() {
           className="banner-image"
         />
 
-        <a  class="whats-app" href="https://wa.me/918700420083" target="_blank" rel="noopener noreferrer">
+        <a  class="whats-app" href="https://wa.me/918588805295" target="_blank" rel="noopener noreferrer">
     <i class="fab fa-whatsapp my-float"></i>
 </a>
 
-  <a  class="phone" href="tel:+918700420083" target="_blank">
+  <a  class="phone" href="tel:+918588805295" target="_blank">
     <i class="fas fa-phone-alt my-float"></i>
 </a>
 
