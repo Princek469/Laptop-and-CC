@@ -186,7 +186,7 @@ export default function Contact() {
       <div className="info-card-icon">📞</div>
       <div className="info-card-content">
         <h4>Call Us</h4>
-        <p><strong>+91 8700420083</strong></p>
+        <p><strong>+91 8588805295</strong></p>
         <p>Available during working hours</p>
       </div>
     </div>

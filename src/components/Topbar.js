@@ -13,7 +13,7 @@ export default function Topbar() {
       
       <div className="contact-info">
         
-        <span><i className="">8700420083</i></span>
+        <span><i className="">8588805295</i></span>
         <span><i className=""></i>fixitlap.in@gmail.com</span>
       </div>
       <div className="social-links">
